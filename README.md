@@ -67,17 +67,18 @@ Pages included:
 ## 📁 Project Structure
 
 ```bash
-project/
+CompanyWebsite/
 │
 ├── index.html
 ├── about.html
 ├── contact.html
 │
-├── css/
-│   └── style.css
-│
-├── js/
-│   └── script.js
-│
-└── images/
-    └── coding.jpg
+├──src
+    └──css/
+    │   └── style.css
+    │
+    ├── js/
+    │   └── script.js
+    │
+    └── images/
+          └── coding.jpg
